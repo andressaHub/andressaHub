@@ -1,16 +1,38 @@
-## Hi there 👋
+# 👩‍💻 Andressa | QA & Test Automation  
 
-<!--
-**andressaHub/andressaHub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Seja bem-vindo(a) ao meu perfil! 🚀  
+Atualmente estou focada em aprender e evoluir na área de **Qualidade de Software** com ênfase em **automação de testes**.  
+Meu objetivo é unir boas práticas de QA a ferramentas modernas para garantir entregas cada vez mais confiáveis.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 O que estou estudando agora  
+- 🐍 **Python** → lógica, automação e testes  
+- 🤖 **Robot Framework** → automação de testes de forma prática e escalável  
+- 📬 **Postman** → testes de API manuais e automatizados  
+
+---
+
+## 🛠️ Habilidades em desenvolvimento  
+- Automação de testes (UI & API)  
+- Boas práticas de QA  
+- Criação de cenários de teste  
+- Git & GitHub para versionamento  
+
+---
+
+## 📊 Estatísticas no GitHub  
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=andressaHub&show_icons=true&theme=tokyonight)  
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=andressaHub&layout=compact&theme=tokyonight)  
+
+---
+
+## 🌐 Onde me encontrar  
+- 💼 LinkedIn: www.linkedin.com/in/andressa-souza-7466041a5
+- ✉️ **andressa.de2025@gmail.com**  
+
+---
+
+✨ Obrigada por visitar meu perfil!  
+Sempre aberta a trocar experiências e aprender coisas novas.  
