@@ -21,7 +21,7 @@ Meu objetivo é unir boas práticas de QA a ferramentas modernas para garantir e
 
 ---
 
-## 📊 Estatísticas no GitHub  
+## 📊 Estatísticas  
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=andressaHub&show_icons=true&theme=tokyonight)  
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=andressaHub&layout=compact&theme=tokyonight)  
