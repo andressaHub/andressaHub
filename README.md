@@ -9,7 +9,10 @@ Meu objetivo é unir boas práticas de QA a ferramentas modernas para garantir e
 ## 📚 O que estou estudando agora  
 - 🐍 **Python** → lógica, automação e testes  
 - 🤖 **Robot Framework** → automação de testes de forma prática e escalável  
-- 📬 **Postman** → testes de API manuais e automatizados  
+- 📬 **Postman** → testes de API manuais e automatizados
+
+## 🗣️ Idiomas
+- 🇬🇧 Inglês: nível B1, em processo de aprofundamento
 
 ---
 
