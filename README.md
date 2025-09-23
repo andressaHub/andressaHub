@@ -12,7 +12,7 @@ Meu objetivo é unir boas práticas de QA a ferramentas modernas para garantir e
 - 📬 **Postman** → testes de API manuais e automatizados
 
 ## 🗣️ Idiomas
-- 🇬🇧 Inglês: nível B1, em processo de aprofundamento
+- 📘 Inglês: nível B1, em processo de aprofundamento
 
 ---
 
